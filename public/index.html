@@ -178,7 +178,7 @@ h2::after{content:"";position:absolute;left:0;bottom:0;width:60px;height:5px;bor
   <div class="timeline">
     <div class="item">
       <h3>Artificial Intelligence Intern – Infosys Springboard</h3>
-      <p class="muted">Aug 2026 – present · Artificial intelligence</p>
+      <p class="muted">Aug 2026 – Oct 2026 · Artificial intelligence</p>
       <ul class="tight"><li>Building practical AI skills through the Springboard internship program.</li></ul>
     </div>
   </div>
@@ -257,7 +257,28 @@ $("#skillGrid").innerHTML=Object.entries(skills).map(([k,v])=>`<div class="card"
 const projects=[
 {t:"Hospital Management System",c:"#9BE7C4",tech:["React.js","Node.js","Express.js","Firebase","Gemini API"],d:"A full-stack system with four user roles: patient, doctor, administrator and pharmacist.",f:"Role-based access, REST APIs, Firestore and Storage, AI healthcare assistant, Firebase Hosting.",me:"Built the REST APIs and Firebase Authentication.",g:"https://github.com/Samratroy2/Doctor-Patient-Pharmacist"},
 {t:"Smart Aid",c:"#FFD23F",tech:["React.js","Firebase","Gemini API","Google Maps API"],d:"An AI disaster response platform connecting NGOs, volunteers and administrators.",f:"AI need classification, chatbot, volunteer recommendation, predictive analytics, live map coordination.",me:"Built the platform with 5+ core features and deployed it.",g:"https://github.com/Samratroy2/Google",l:"https://smartaid-f2eee.web.app/"},
-{t:"Anime and TV Episode Tracker",c:"#B8C7FF",tech:["React.js","Firebase"],d:"A multi-user app for tracking anime and TV show episodes.",f:"Secure sign-in, real-time watchlist sync, 10+ reusable React components.",me:"Built and deployed the whole app.",g:"https://github.com/Samratroy2/Series_tracker",l:"https://anime-tracker-496314.web.app/"}];
+{t:"Anime and TV Episode Tracker",c:"#B8C7FF",tech:["React.js","Firebase"],d:"A multi-user app for tracking anime and TV show episodes.",f:"Secure sign-in, real-time watchlist sync, 10+ reusable React components.",me:"Built and deployed the whole app.",g:"https://github.com/Samratroy2/Series_tracker",l:"https://anime-tracker-496314.web.app/"},
+{
+  t: "Intelligent Bug Diagnosis Platform",
+  c: "#FFB8A9",
+  tech: [
+    "Python",
+    "Flask",
+    "FAISS",
+    "Sentence Transformers",
+    "Scikit-learn",
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  d: "An AI-powered platform that analyzes software defects, finds similar historical bugs, and assists developers with fix recommendations.",
+  f: "Semantic similarity search, FAISS vector indexing, historical bug retrieval, Flask REST APIs, knowledge-base search, defect management, interactive web interface.",
+  me: "Developed the AI-powered bug analysis system using Sentence Transformers and FAISS, built Flask REST APIs, and deployed the application using Render.",
+  g: "https://github.com/Samratroy2/Bug-Diagnosis",
+  l: "https://bug-diagnosis-demo.onrender.com/"
+}
+];
+
 const techs=["All",...new Set(projects.flatMap(p=>p.tech))];
 function render(f){
   $("#filters").innerHTML=techs.map(t=>`<button aria-pressed="${t===f}" data-t="${t}">${t}</button>`).join("");
