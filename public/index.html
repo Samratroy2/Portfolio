@@ -250,12 +250,9 @@ h2::after{content:"";position:absolute;left:0;bottom:0;width:60px;height:5px;bor
 <script>
 const $=s=>document.querySelector(s);
 
-/* ====== CONFIG ======
-   Backend URL used for the contact form when the site is NOT served from the
-   same server (e.g. Firebase Hosting). Replace with your Render URL.
-   On localhost the form posts to the same origin (node server.js). */
-const BACKEND_URL="https://portfolio-yzr4.onrender.com";
-const API_BASE=(location.hostname==="localhost"||location.hostname==="127.0.0.1")?"":BACKEND_URL;
+/* The site and the backend are served by the same Node server (server.js),
+   so the form posts to the same origin. No CORS and no backend URL needed. */
+const API_BASE="";
 
 const sections=[["home","Home"],["about","About"],["skills","Skills"],["projects","Projects"],["experience","Experience"],["education","Education"],["certifications","Awards"],["coding","Coding"],["resume","Resume"],["contact","Contact"]];
 
