@@ -250,9 +250,11 @@ h2::after{content:"";position:absolute;left:0;bottom:0;width:60px;height:5px;bor
 <script>
 const $=s=>document.querySelector(s);
 
-/* The site and the backend are served by the same Node server (server.js),
-   so the form posts to the same origin. No CORS and no backend URL needed. */
-const API_BASE="";
+/* Same origin when served by the Node server (Render or localhost).
+   On any other host (e.g. Firebase Hosting) call the Render backend. */
+const BACKEND_URL="https://portfolio-1-9jh8.onrender.com";
+const SAME_ORIGIN=/(^localhost$|^127\.0\.0\.1$|\.onrender\.com$)/.test(location.hostname);
+const API_BASE=SAME_ORIGIN?"":BACKEND_URL;
 
 const sections=[["home","Home"],["about","About"],["skills","Skills"],["projects","Projects"],["experience","Experience"],["education","Education"],["certifications","Awards"],["coding","Coding"],["resume","Resume"],["contact","Contact"]];
 
